@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-**Backend Engineer** · Java / Kotlin / Spring WebFlux
+**Reactive Backend Engineer** · Kotlin · Spring WebFlux · Coroutines · R2DBC · MongoDB
 
 #### 💼 Experience & Activities
 - **카카오페이** 서버 개발자 (2023.01 ~ 현재)
