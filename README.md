@@ -9,7 +9,7 @@
 
 #### 🛡️ Security & Bug Bounty
 - **KISA S/W 신규 취약점 신고포상제 [명예의 전당](https://knvd.krcert.or.kr/overview/honor) 2년 연속 TOP 10** (2022년 4위 · 2021년 8위)
-- KISA CVE 3건 등록 (`CVE-2021-26631`, `CVE-2021-26636`, `CVE-2021-26628`) · [Bug Bounty History](./BugBounty_History.md)
+- KISA KVE 21건 · CVE 3건 등록 (`CVE-2021-26631`, `CVE-2021-26636`, `CVE-2021-26628`) · [Bug Bounty History](./BugBounty_History.md)
 - 우리은행 모의해킹 대회 **‘우리콘’** 대상 (2021) · **KOSPO** 정보보안 경진대회 대상 (2020)
 
 #### ✍️ Writing & Links
