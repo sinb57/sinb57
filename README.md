@@ -5,7 +5,7 @@
 #### 💼 Experience & Activities
 - **카카오페이** 서버 개발자 (2023.01 ~ 현재)
 - **우아한테크코스** 7기 백엔드 레벨2 코드리뷰어 (2025) · 4기 백엔드 수료 (2022)
-- **K.knock** 경기대학교 정보보호 동아리 수료
+- **K.knock** 경기대학교 정보보호 동아리 회장
 
 #### 🛡️ Security & Bug Bounty
 - **KISA S/W 신규 취약점 신고포상제 [명예의 전당](https://knvd.krcert.or.kr/overview/honor) 2년 연속 TOP 10** (2022년 4위 · 2021년 8위)
