@@ -17,13 +17,13 @@
 
 ## 2021
 
-* KVE-2021-1261  파라미터 조작을 통한 결제 금액 변조 [CVE-2021-26631](https://knvd.krcert.or.kr/detailDos.do?IDX=5610)
+* KVE-2021-1261  파라미터 조작을 통한 결제 금액 변조 [CVE-2021-26631](https://knvd.krcert.or.kr/info/vuln/public/detail?id=628509f0d082fd0d2a52be24)
 * KVE-2021-1331  maxboard 메일발송기능 원클릭 RCE
 * KVE-2021-1360  [HTC] 파라미터 조작 타인 개인정보 열람
 * KVE-2021-1645  파라미터 조작 결제 금액 변조
-* KVE-2021-1676  Stored XSS와 SQL Injection을 연계한 체이닝 RCE [CVE-2021-26636](https://knvd.krcert.or.kr/detailDos.do?IDX=5643)
+* KVE-2021-1676  Stored XSS와 SQL Injection을 연계한 체이닝 RCE [CVE-2021-26636](https://knvd.krcert.or.kr/info/vuln/public/detail?id=62b1dcf0d082fd0d2a52be28)
 * KVE-2021-1706  Stored XSS와 CSRF를 연계한, 메일발송기능 체이닝 RCE
-* KVE-2021-1707  Stored XSS를 연계한 LFI 체이닝 RCE [CVE-2021-26628](https://knvd.krcert.or.kr/detailDos.do?IDX=5589)
+* KVE-2021-1707  Stored XSS를 연계한 LFI 체이닝 RCE [CVE-2021-26628](https://knvd.krcert.or.kr/info/vuln/public/detail?id=6266b770d082fd0d2a52be21)
 * KVE-2021-2058  Blind SQL Injection
 * KVE-2021-2059  Blind SQL Injection
 
