@@ -14,4 +14,4 @@
 
 #### ✍️ Writing & Links
 - 카카오페이 기술블로그 「[URL이 이상해요! Java와 Spring 중 범인은 누구?](https://tech.kakaopay.com/post/url-is-strange/)」 (2024)
-- [Blog (Tistory)](https://sinb57.tistory.com) · [LinkedIn](https://www.linkedin.com/in/sinb57/)
+- [LinkedIn](https://www.linkedin.com/in/sinb57/)
